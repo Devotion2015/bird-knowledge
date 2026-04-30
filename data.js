@@ -1,0 +1,87 @@
+// 鸟类数据 - 在这里添加更多鸟类
+const birdsData = [
+    {
+        id: 'sparrow',
+        name: '麻雀',
+        latin: 'Passer montanus',
+        icon: '🐦',
+        gradient: 'linear-gradient(135deg, #f093fb 0%, #f5576c 100%)',
+        family: '雀科麻雀属',
+        length: '12-15厘米',
+        distribution: '全国各地',
+        protection: '三有动物',
+        description: '麻雀是最常见的城市鸟类之一，它们适应性强，善于在人类居住区生活。麻雀喜欢群居，常成群活动。它们主要以谷物、种子和昆虫为食。虽然常见，但麻雀其实是捕虫能手，一只麻雀一年能消灭上万只害虫。',
+        audioTitle: '麻雀叫声 - 清脆的啾啾声',
+        tags: ['留鸟', '城市鸟类', '群居']
+    },
+    {
+        id: 'magpie',
+        name: '喜鹊',
+        latin: 'Pica pica',
+        icon: '🦅',
+        gradient: 'linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)',
+        family: '鸦科喜鹊属',
+        length: '40-50厘米',
+        distribution: '欧亚大陆',
+        protection: '三有动物',
+        description: '喜鹊是中国传统文化中的吉祥鸟，有着黑白相间的美丽羽毛和长尾巴。它们非常聪明，会使用工具，记忆力惊人。喜鹊喜欢在高大的树木或建筑物上筑巢，它们的巢非常精致，被称为"空中别墅"。',
+        audioTitle: '喜鹊叫声 - 喳喳报喜',
+        tags: ['留鸟', '聪明', '吉祥鸟']
+    },
+    {
+        id: 'swallow',
+        name: '家燕',
+        latin: 'Hirundo rustica',
+        icon: '🕊️',
+        gradient: 'linear-gradient(135deg, #fa709a 0%, #fee140 100%)',
+        family: '燕科燕属',
+        length: '17-20厘米',
+        distribution: '全球广泛',
+        protection: '三有动物',
+        description: '燕子是春天的使者，每年春天从南方飞回北方繁殖。它们有着剪刀般的尾巴，飞行技巧高超，可以在空中捕食昆虫。燕子喜欢在屋檐下筑巢，被视为吉祥的象征。一只燕子一个夏天能吃掉几十万只害虫，是农民的好朋友。',
+        audioTitle: '家燕叫声 - 清脆的啾啾声',
+        tags: ['夏候鸟', '益鸟', '飞行高手']
+    },
+    {
+        id: 'cuckoo',
+        name: '大杜鹃',
+        latin: 'Cuculus canorus',
+        icon: '🦉',
+        gradient: 'linear-gradient(135deg, #a8edea 0%, #fed6e3 100%)',
+        family: '杜鹃科杜鹃属',
+        length: '32-34厘米',
+        distribution: '全国大部分地区',
+        protection: '三有动物',
+        description: '大杜鹃，俗称布谷鸟，以其独特的"布谷"叫声闻名。它们是典型的巢寄生鸟类，不自己筑巢，而是将卵产在其他鸟类的巢中，由宿主代为孵化和育雏。大杜鹃主要以昆虫为食，尤其喜食毛虫，是森林害虫的重要天敌。',
+        audioTitle: '大杜鹃叫声 - 布谷布谷',
+        tags: ['夏候鸟', '益鸟', '巢寄生']
+    },
+    {
+        id: 'bulbul',
+        name: '白头鹎',
+        latin: 'Pycnonotus sinensis',
+        icon: '🐤',
+        gradient: 'linear-gradient(135deg, #d299c2 0%, #fef9d7 100%)',
+        family: '鹎科鹎属',
+        length: '17-22厘米',
+        distribution: '长江以南地区',
+        protection: '三有动物',
+        description: '白头鹎因头后部有一圈白羽而得名，是南方城市中最常见的鸟类之一。它们叫声婉转动听，性情活泼，喜欢在枝头跳跃。白头鹎是杂食性鸟类，春夏季节以昆虫为主食，秋冬则以植物果实为主，是传播种子的重要媒介。',
+        audioTitle: '白头鹎叫声 - 婉转动听',
+        tags: ['留鸟', '城市鸟类', '鸣禽']
+    },
+    {
+        id: 'tit',
+        name: '大山雀',
+        latin: 'Parus major',
+        icon: '🐣',
+        gradient: 'linear-gradient(135deg, #89f7fe 0%, #66a6ff 100%)',
+        family: '山雀科山雀属',
+        length: '13-15厘米',
+        distribution: '全国各地',
+        protection: '三有动物',
+        description: '大山雀体型虽小，却是捕虫高手。它们有着黑白分明的羽色，活泼好动，常在树枝间跳跃寻找昆虫。大山雀的巢通常筑在树洞或岩石缝隙中。它们也是能在冬季生存的少数鸟类之一，会储存食物以备不时之需。',
+        audioTitle: '大山雀叫声 - 急促的啾啾声',
+        tags: ['留鸟', '益鸟', '小巧']
+    }
+];

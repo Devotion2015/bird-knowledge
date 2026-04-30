@@ -19,7 +19,7 @@
         }
         
         .container {
-            max-width: 800px;
+            max-width: 1200px;
             margin: 0 auto;
         }
         
@@ -40,142 +40,156 @@
             opacity: 0.9;
         }
         
+        .search-box {
+            max-width: 500px;
+            margin: 0 auto 30px;
+            position: relative;
+        }
+        
+        .search-box input {
+            width: 100%;
+            padding: 15px 20px;
+            border: none;
+            border-radius: 30px;
+            font-size: 1rem;
+            outline: none;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        
+        .search-box input::placeholder {
+            color: #aaa;
+        }
+        
+        .filter-tags {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 30px;
+        }
+        
+        .filter-tag {
+            background: rgba(255,255,255,0.2);
+            color: white;
+            padding: 8px 18px;
+            border-radius: 20px;
+            cursor: pointer;
+            transition: all 0.3s;
+            border: 2px solid transparent;
+        }
+        
+        .filter-tag:hover,
+        .filter-tag.active {
+            background: white;
+            color: #667eea;
+            border-color: white;
+        }
+        
+        .birds-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 20px;
+            padding: 20px 0;
+        }
+        
         .bird-card {
             background: white;
             border-radius: 20px;
-            padding: 30px;
-            margin-bottom: 20px;
-            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
-            transition: transform 0.3s ease;
+            padding: 25px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            text-decoration: none;
+            color: inherit;
+            display: block;
         }
         
         .bird-card:hover {
-            transform: translateY(-5px);
+            transform: translateY(-10px);
+            box-shadow: 0 20px 50px rgba(0,0,0,0.2);
         }
         
-        .bird-header {
-            display: flex;
-            align-items: center;
-            margin-bottom: 20px;
-        }
-        
-        .bird-icon {
-            width: 80px;
-            height: 80px;
-            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+        .card-icon {
+            width: 100px;
+            height: 100px;
+            margin: 0 auto 20px;
             border-radius: 50%;
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 2.5rem;
-            margin-right: 20px;
+            font-size: 3rem;
         }
         
-        .bird-title h2 {
+        .card-title {
+            text-align: center;
+            margin-bottom: 10px;
+        }
+        
+        .card-title h2 {
             color: #333;
-            font-size: 1.8rem;
+            font-size: 1.5rem;
             margin-bottom: 5px;
         }
         
-        .bird-title .latin {
+        .card-title .latin {
             color: #888;
             font-style: italic;
-            font-size: 0.9rem;
+            font-size: 0.85rem;
         }
         
-        .bird-info {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        .card-info {
+            display: flex;
+            justify-content: center;
             gap: 15px;
-            margin-bottom: 20px;
-        }
-        
-        .info-item {
-            background: #f8f9fa;
-            padding: 15px;
-            border-radius: 10px;
-        }
-        
-        .info-item label {
+            margin-bottom: 15px;
             color: #666;
             font-size: 0.85rem;
-            display: block;
-            margin-bottom: 5px;
         }
         
-        .info-item value {
-            color: #333;
-            font-weight: 600;
-            font-size: 1rem;
-        }
-        
-        .bird-description {
-            color: #555;
-            line-height: 1.8;
-            margin-bottom: 20px;
-        }
-        
-        .audio-player {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            border-radius: 10px;
-            padding: 15px 20px;
-            color: white;
-            display: flex;
-            align-items: center;
-            gap: 15px;
-        }
-        
-        .play-btn {
-            width: 50px;
-            height: 50px;
-            background: white;
-            border: none;
-            border-radius: 50%;
-            cursor: pointer;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.2rem;
-            transition: transform 0.2s;
-        }
-        
-        .play-btn:hover {
-            transform: scale(1.1);
-        }
-        
-        .audio-info {
-            flex: 1;
-        }
-        
-        .audio-info .label {
-            font-size: 0.85rem;
-            opacity: 0.9;
-        }
-        
-        .audio-info .title {
-            font-weight: 600;
-        }
-        
-        .tags {
+        .card-tags {
             display: flex;
             flex-wrap: wrap;
-            gap: 8px;
-            margin-top: 15px;
+            justify-content: center;
+            gap: 6px;
         }
         
-        .tag {
+        .card-tag {
             background: #e3f2fd;
             color: #1976d2;
-            padding: 5px 12px;
-            border-radius: 20px;
-            font-size: 0.85rem;
+            padding: 4px 10px;
+            border-radius: 12px;
+            font-size: 0.8rem;
+        }
+        
+        .view-btn {
+            display: block;
+            text-align: center;
+            margin-top: 15px;
+            padding: 10px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-radius: 10px;
+            font-weight: 600;
+            transition: opacity 0.3s;
+        }
+        
+        .bird-card:hover .view-btn {
+            opacity: 0.9;
         }
         
         footer {
             text-align: center;
             color: white;
-            padding: 30px;
+            padding: 40px 20px;
             opacity: 0.8;
+        }
+        
+        .no-results {
+            grid-column: 1 / -1;
+            text-align: center;
+            color: white;
+            padding: 60px 20px;
+            font-size: 1.2rem;
         }
         
         @media (max-width: 600px) {
@@ -183,14 +197,13 @@
                 font-size: 1.8rem;
             }
             
-            .bird-header {
-                flex-direction: column;
-                text-align: center;
+            .birds-grid {
+                grid-template-columns: 1fr;
             }
             
-            .bird-icon {
-                margin-right: 0;
-                margin-bottom: 15px;
+            .card-info {
+                flex-direction: column;
+                gap: 5px;
             }
         }
     </style>
@@ -202,148 +215,20 @@
             <p>认识身边的飞羽精灵，聆听大自然的声音</p>
         </header>
         
-        <!-- 麻雀 -->
-        <div class="bird-card">
-            <div class="bird-header">
-                <div class="bird-icon">🐦</div>
-                <div class="bird-title">
-                    <h2>麻雀</h2>
-                    <span class="latin">Passer montanus</span>
-                </div>
-            </div>
-            
-            <div class="bird-info">
-                <div class="info-item">
-                    <label>科属</label>
-                    <value>雀科麻雀属</value>
-                </div>
-                <div class="info-item">
-                    <label>体长</label>
-                    <value>12-15厘米</value>
-                </div>
-                <div class="info-item">
-                    <label>分布</label>
-                    <value>全国各地</value>
-                </div>
-                <div class="info-item">
-                    <label>保护级别</label>
-                    <value>三有动物</value>
-                </div>
-            </div>
-            
-            <div class="bird-description">
-                麻雀是最常见的城市鸟类之一，它们适应性强，善于在人类居住区生活。麻雀喜欢群居，常成群活动。它们主要以谷物、种子和昆虫为食。虽然常见，但麻雀其实是捕虫能手，一只麻雀一年能消灭上万只害虫。
-            </div>
-            
-            <div class="audio-player">
-                <button class="play-btn">▶️</button>
-                <div class="audio-info">
-                    <div class="label">鸟鸣声</div>
-                    <div class="title">麻雀叫声 - 清脆的啾啾声</div>
-                </div>
-            </div>
-            
-            <div class="tags">
-                <span class="tag">留鸟</span>
-                <span class="tag">城市鸟类</span>
-                <span class="tag">群居</span>
-            </div>
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="搜索鸟类名称...">
         </div>
         
-        <!-- 喜鹊 -->
-        <div class="bird-card">
-            <div class="bird-header">
-                <div class="bird-icon" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">🦅</div>
-                <div class="bird-title">
-                    <h2>喜鹊</h2>
-                    <span class="latin">Pica pica</span>
-                </div>
-            </div>
-            
-            <div class="bird-info">
-                <div class="info-item">
-                    <label>科属</label>
-                    <value>鸦科喜鹊属</value>
-                </div>
-                <div class="info-item">
-                    <label>体长</label>
-                    <value>40-50厘米</value>
-                </div>
-                <div class="info-item">
-                    <label>分布</label>
-                    <value>欧亚大陆</value>
-                </div>
-                <div class="info-item">
-                    <label>保护级别</label>
-                    <value>三有动物</value>
-                </div>
-            </div>
-            
-            <div class="bird-description">
-                喜鹊是中国传统文化中的吉祥鸟，有着黑白相间的美丽羽毛和长尾巴。它们非常聪明，会使用工具，记忆力惊人。喜鹊喜欢在高大的树木或建筑物上筑巢，它们的巢非常精致，被称为"空中别墅"。
-            </div>
-            
-            <div class="audio-player">
-                <button class="play-btn">▶️</button>
-                <div class="audio-info">
-                    <div class="label">鸟鸣声</div>
-                    <div class="title">喜鹊叫声 - 喳喳报喜</div>
-                </div>
-            </div>
-            
-            <div class="tags">
-                <span class="tag">留鸟</span>
-                <span class="tag">聪明</span>
-                <span class="tag">吉祥鸟</span>
-            </div>
+        <div class="filter-tags" id="filterTags">
+            <span class="filter-tag active" data-filter="all">全部</span>
+            <span class="filter-tag" data-filter="留鸟">留鸟</span>
+            <span class="filter-tag" data-filter="候鸟">候鸟</span>
+            <span class="filter-tag" data-filter="城市鸟类">城市</span>
+            <span class="filter-tag" data-filter="益鸟">益鸟</span>
         </div>
         
-        <!-- 燕子 -->
-        <div class="bird-card">
-            <div class="bird-header">
-                <div class="bird-icon" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">🕊️</div>
-                <div class="bird-title">
-                    <h2>家燕</h2>
-                    <span class="latin">Hirundo rustica</span>
-                </div>
-            </div>
-            
-            <div class="bird-info">
-                <div class="info-item">
-                    <label>科属</label>
-                    <value>燕科燕属</value>
-                </div>
-                <div class="info-item">
-                    <label>体长</label>
-                    <value>17-20厘米</value>
-                </div>
-                <div class="info-item">
-                    <label>分布</label>
-                    <value>全球广泛</value>
-                </div>
-                <div class="info-item">
-                    <label>保护级别</label>
-                    <value>三有动物</value>
-                </div>
-            </div>
-            
-            <div class="bird-description">
-                燕子是春天的使者，每年春天从南方飞回北方繁殖。它们有着剪刀般的尾巴，飞行技巧高超，可以在空中捕食昆虫。燕子喜欢在屋檐下筑巢，被视为吉祥的象征。一只燕子一个夏天能吃掉几十万只害虫，是农民的好朋友。
-            </div>
-            
-            <div class="audio-player">
-                <button class="play-btn">▶️</button>
-                <div class="audio-info">
-                    <div class="label">鸟鸣声</div>
-                    <div class="title">家燕叫声 - 清脆的啾啾声</div>
-                </div>
-            </div>
-            
-            <div class="tags">
-                <span class="tag">夏候鸟</span>
-                <span class="tag">益鸟</span>
-                <span class="tag">飞行高手</span>
-            </div>
+        <div class="birds-grid" id="birdsGrid">
+            <!-- 动态生成 -->
         </div>
         
         <footer>
@@ -351,5 +236,66 @@
             <p style="margin-top: 10px; font-size: 0.9rem;">© 2026 鸟类科普 | 免费分享，禁止商用</p>
         </footer>
     </div>
+    
+    <script src="data.js"></script>
+    <script>
+        // 渲染鸟类卡片
+        function renderBirds(birds) {
+            const grid = document.getElementById('birdsGrid');
+            
+            if (birds.length === 0) {
+                grid.innerHTML = '<div class="no-results">暂无匹配的鸟类</div>';
+                return;
+            }
+            
+            grid.innerHTML = birds.map(bird => `
+                <a href="bird.html?id=${bird.id}" class="bird-card">
+                    <div class="card-icon" style="background: ${bird.gradient}">${bird.icon}</div>
+                    <div class="card-title">
+                        <h2>${bird.name}</h2>
+                        <span class="latin">${bird.latin}</span>
+                    </div>
+                    <div class="card-info">
+                        <span>${bird.family}</span>
+                        <span>${bird.length}</span>
+                    </div>
+                    <div class="card-tags">
+                        ${bird.tags.map(tag => `<span class="card-tag">${tag}</span>`).join('')}
+                    </div>
+                    <div class="view-btn">查看详情 →</div>
+                </a>
+            `).join('');
+        }
+        
+        // 搜索功能
+        document.getElementById('searchInput').addEventListener('input', (e) => {
+            const query = e.target.value.toLowerCase();
+            const filtered = birdsData.filter(bird => 
+                bird.name.includes(query) || 
+                bird.latin.toLowerCase().includes(query) ||
+                bird.family.includes(query)
+            );
+            renderBirds(filtered);
+        });
+        
+        // 筛选功能
+        document.querySelectorAll('.filter-tag').forEach(tag => {
+            tag.addEventListener('click', () => {
+                document.querySelectorAll('.filter-tag').forEach(t => t.classList.remove('active'));
+                tag.classList.add('active');
+                
+                const filter = tag.dataset.filter;
+                if (filter === 'all') {
+                    renderBirds(birdsData);
+                } else {
+                    const filtered = birdsData.filter(bird => bird.tags.includes(filter));
+                    renderBirds(filtered);
+                }
+            });
+        });
+        
+        // 初始渲染
+        renderBirds(birdsData);
+    </script>
 </body>
 </html>
